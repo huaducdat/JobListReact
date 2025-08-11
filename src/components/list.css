@@ -1,0 +1,59 @@
+ol {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  text-align: center;
+  margin-top: 30px;
+  padding: 15px 30px;
+  gap: 9px;
+}
+h1 {
+  margin-bottom: 6px;
+  margin-top: 30px;
+  align-self: center;
+  text-align: center;
+}
+li {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 15px;
+  background-color: rgb(231, 231, 231);
+  border-radius: 6px;
+  width: 100%;
+  flex-wrap: wrap;
+  text-overflow: clip;
+}
+label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+.toggleBox {
+  margin: 0;
+  padding: 0;
+}
+li div {
+  display: flex;
+  gap: 30px;
+}
+@media (min-width: 500px) {
+  li {
+    min-width: 0;
+    width: 60ch;
+  }
+}
+@media (min-width: 900px) {
+  li {
+    width: 90ch;
+  }
+}
+@media (min-width: 1400px) {
+  li {
+    width: 150ch;
+  }
+}

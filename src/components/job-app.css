@@ -1,0 +1,66 @@
+.job-app {
+  background: white;
+  border: 2px solid black;
+  border-radius: 18px;
+  padding: 15px 30px;
+  margin-top: 60px;
+  gap: 9px;
+  display: flex;
+  font-weight: bold;
+  font-size: 1.2rem;
+  flex-wrap: wrap;
+}
+button {
+  font-weight: bold;
+  padding: 6px 15px;
+  border: 1px solid rgba(0, 0, 0, 0);
+  background-color: rgb(0, 132, 255);
+  color: white;
+  border-radius: 1rem;
+  transition: 0.3s ease;
+}
+button:hover {
+  border: 1px solid black;
+  background-color: white;
+  color: black;
+}
+@keyframes flash {
+  0% {
+    background-color: white;
+  }
+  30% {
+    background-color: black;
+  }
+  60% {
+    background-color: white;
+  }
+  90% {
+    background-color: black;
+  }
+  100% {
+    background-color: white;
+  }
+}
+button.animate {
+  animation: flash 0.3s ease;
+}
+#job-input {
+  border: none;
+  background-color: rgb(223, 223, 223);
+  padding: 3px 6px;
+  line-height: 1.2rem;
+  border-radius: 3px;
+  outline-color: rgb(0, 89, 255);
+  min-width: 0;
+}
+#job-input:focus {
+  outline-style: solid;
+  outline-width: 2px;
+  background-color: white;
+}
+@media (min-width: 500px) {
+  #job-input {
+    width: 51ch;
+    min-width: 0;
+  }
+}
